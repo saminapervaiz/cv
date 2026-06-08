@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samina Pervaiz — Educator & Administrator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=Hanken+Grotesk:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f1e6;
+  --paper-2:#efe6d4;
+  --ink:#231d16;
+  --ink-soft:#5c5347;
+  --teal:#1c6f68;
+  --teal-deep:#124a45;
+  --teal-soft:#5bbdb8;
+  --ochre:#c8743a;
+  --ochre-soft:#e2a96b;
+  --line:#d9cdb6;
+  --card:#fffdf8;
+  --shadow:rgba(40,30,18,.16);
+  --nav-bg:rgba(247,241,230,.82);
+  --grain:.04;
+}
+html[data-theme="dark"]{
+  --paper:#15201f;
+  --paper-2:#101a19;
+  --ink:#f1ead9;
+  --ink-soft:#b7ada0;
+  --teal:#5bbdb8;
+  --teal-deep:#8fd6d1;
+  --teal-soft:#3a8983;
+  --ochre:#e2a96b;
+  --ochre-soft:#c8743a;
+  --line:#2c3b39;
+  --card:#1b2827;
+  --shadow:rgba(0,0,0,.4);
+  --nav-bg:rgba(21,32,31,.82);
+  --grain:.05;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Hanken Grotesk',sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.6;
+  overflow-x:hidden;
+  transition:background .5s ease,color .5s ease;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;opacity:var(--grain);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+h1,h2,h3,.display{font-family:'Fraunces',serif;font-weight:600;line-height:1.05}
+::selection{background:var(--teal);color:var(--paper)}
+
+/* ---------- NAV ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:.7rem clamp(1rem,4vw,3rem);
+  background:var(--nav-bg);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);transition:background .5s;
+}
+.brand{display:flex;align-items:center;gap:.65rem;font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;letter-spacing:.01em}
+.monogram{
+  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
+  background:var(--teal);color:var(--paper);font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;
+  box-shadow:0 4px 14px var(--shadow);flex-shrink:0;
+}
+.nav-links{display:flex;gap:.3rem;align-items:center}
+.nav-links a{
+  color:var(--ink-soft);text-decoration:none;font-size:.82rem;font-weight:600;
+  padding:.4rem .7rem;border-radius:999px;transition:.25s;letter-spacing:.02em;
+}
+.nav-links a:hover{color:var(--teal);background:var(--paper-2)}
+.nav-tools{display:flex;gap:.5rem;align-items:center}
+.toolbtn{
+  border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:999px;cursor:pointer;font-family:'Hanken Grotesk',sans-serif;
+  font-weight:700;font-size:.78rem;padding:.42rem .7rem;transition:.25s;display:flex;align-items:center;gap:.3rem;
+}
+.toolbtn:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-1px)}
+.lang-toggle b{color:var(--teal)}
+@media(max-width:880px){.nav-links{display:none}}
+
+/* ---------- HERO ---------- */
+header.hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  padding:7rem clamp(1.2rem,5vw,4rem) 4rem;overflow:hidden;
+}
+.weave{position:absolute;inset:0;z-index:0;opacity:.5;pointer-events:none}
+.hero-grid{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;
+  gap:clamp(2rem,5vw,5rem);align-items:center;max-width:1200px;margin:0 auto;width:100%;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.55rem;font-size:.78rem;font-weight:700;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin-bottom:1.3rem;
+}
+.eyebrow::before{content:"";width:34px;height:2px;background:var(--ochre)}
+.hero h1{
+  font-size:clamp(3rem,8vw,6rem);font-weight:600;letter-spacing:-.02em;
+  font-optical-sizing:auto;line-height:.95;
+}
+.hero h1 .ital{font-style:italic;color:var(--teal);font-weight:500}
+.hero .role{
+  font-family:'Fraunces',serif;font-style:italic;font-size:clamp(1.2rem,2.5vw,1.7rem);
+  color:var(--ink-soft);margin:1.1rem 0 1.4rem;font-weight:400;
+}
+.hero p.lede{font-size:1.05rem;color:var(--ink-soft);max-width:34ch;margin-bottom:2rem}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  text-decoration:none;font-weight:700;font-size:.9rem;padding:.85rem 1.5rem;border-radius:999px;
+  transition:.28s;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:.5rem;
+}
+.btn-primary{background:var(--teal);color:var(--paper);box-shadow:0 8px 22px -8px var(--teal)}
+.btn-primary:hover{background:var(--teal-deep);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+
+/* portrait */
+.portrait-wrap{position:relative;display:grid;place-items:center}
+.portrait-ring{
+  position:absolute;width:118%;height:118%;border-radius:50%;
+  border:1.5px dashed var(--teal-soft);animation:spin 38s linear infinite;
+}
+.portrait-ring::before,.portrait-ring::after{
+  content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--ochre);
+}
+.portrait-ring::before{top:-5px;left:50%}
+.portrait-ring::after{bottom:-5px;left:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait{
+  width:clamp(230px,30vw,360px);aspect-ratio:1;border-radius:50%;overflow:hidden;
+  background:radial-gradient(circle at 50% 30%,var(--paper-2),var(--paper));
+  box-shadow:0 30px 60px -20px var(--shadow);border:6px solid var(--card);position:relative;z-index:2;
+}
+.portrait svg{width:100%;height:100%;display:block}
+.floaty{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.55rem .8rem;box-shadow:0 12px 30px -12px var(--shadow);font-size:.78rem;font-weight:700;
+  display:flex;align-items:center;gap:.45rem;z-index:3}
+.floaty .dot{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.f1{top:8%;left:-6%;animation:bob 5s ease-in-out infinite}
+.f2{bottom:14%;right:-8%;animation:bob 6s ease-in-out infinite .8s}
+.f3{bottom:-2%;left:12%;animation:bob 5.5s ease-in-out infinite .4s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;text-align:center}
+  .eyebrow,.hero p.lede{margin-left:auto;margin-right:auto}
+  .hero-cta{justify-content:center}
+  .portrait-wrap{order:-1}
+}
+
+/* ---------- SECTION SCAFFOLD ---------- */
+section{padding:clamp(4rem,8vw,7rem) clamp(1.2rem,5vw,4rem);position:relative}
+.wrap{max-width:1120px;margin:0 auto}
+.sec-head{display:flex;align-items:flex-end;gap:1.2rem;margin-bottom:3rem;flex-wrap:wrap}
+.sec-num{font-family:'Fraunces',serif;font-size:1rem;color:var(--ochre);font-weight:600;letter-spacing:.1em}
+.sec-head h2{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;flex:1;min-width:240px}
+.sec-head .sub{color:var(--ink-soft);font-size:.95rem;max-width:40ch;font-style:italic;font-family:'Fraunces',serif}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- STATS ---------- */
+.stats{background:var(--teal);color:var(--paper)}
+html[data-theme="dark"] .stats{background:var(--teal-soft);color:#0c1413}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;max-width:1000px;margin:0 auto}
+.stat{text-align:center}
+.stat .num{font-family:'Fraunces',serif;font-size:clamp(2.6rem,6vw,4.2rem);font-weight:600;line-height:1}
+.stat .lbl{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.85;margin-top:.5rem}
+@media(max-width:680px){.stat-grid{grid-template-columns:repeat(2,1fr);gap:2.2rem}}
+
+/* ---------- JOURNEY ---------- */
+.journey-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(1.5rem,4vw,3rem);box-shadow:0 24px 50px -30px var(--shadow)}
+.journey-svg{width:100%;height:auto;display:block;overflow:visible}
+.j-cities{display:flex;justify-content:space-between;margin-top:1.4rem;gap:1rem;flex-wrap:wrap}
+.j-city{flex:1;min-width:160px}
+.j-city h4{font-size:1.15rem;color:var(--teal);margin-bottom:.2rem}
+.j-city span{font-size:.85rem;color:var(--ink-soft)}
+.dash{stroke-dasharray:8 8;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+
+/* ---------- TIMELINE ---------- */
+.timeline{position:relative;margin-left:.4rem}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--teal),var(--ochre))}
+.tl-item{position:relative;padding:0 0 1rem 2.6rem;cursor:pointer}
+.tl-item::before{
+  content:"";position:absolute;left:1px;top:6px;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--teal);transition:.3s;z-index:2;
+}
+.tl-item:hover::before,.tl-item.open::before{background:var(--ochre);border-color:var(--ochre);transform:scale(1.2)}
+.tl-card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.3rem;
+  transition:.3s;box-shadow:0 10px 30px -22px var(--shadow);
+}
+.tl-item:hover .tl-card{transform:translateX(6px);border-color:var(--teal-soft)}
+.tl-top{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap}
+.tl-role{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:600}
+.tl-year{font-size:.8rem;font-weight:800;color:var(--ochre);letter-spacing:.05em;white-space:nowrap}
+.tl-org{color:var(--teal);font-weight:700;font-size:.92rem;margin-top:.15rem}
+.tl-place{color:var(--ink-soft);font-size:.85rem}
+.tl-detail{max-height:0;overflow:hidden;transition:max-height .45s ease,margin .45s ease;color:var(--ink-soft);font-size:.92rem}
+.tl-item.open .tl-detail{max-height:200px;margin-top:.7rem}
+.tl-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  padding:.2rem .6rem;border-radius:999px;background:var(--paper-2);color:var(--teal);margin-top:.6rem}
+
+/* ---------- TWO COL CARDS ---------- */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+@media(max-width:780px){.two-col{grid-template-columns:1fr}}
+.edu-card{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--teal);
+  border-radius:0 16px 16px 0;padding:1.1rem 1.3rem;transition:.3s;
+}
+.edu-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px var(--shadow);border-left-color:var(--ochre)}
+.edu-card .deg{font-family:'Fraunces',serif;font-weight:600;font-size:1.08rem}
+.edu-card .meta{color:var(--ink-soft);font-size:.86rem;margin-top:.25rem}
+.edu-card .yr{color:var(--ochre);font-weight:800;font-size:.8rem}
+
+/* courses chips */
+.chips{display:flex;flex-wrap:wrap;gap:.7rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;
+  font-size:.88rem;transition:.3s;display:flex;flex-direction:column;gap:.15rem;max-width:340px;
+}
+.chip:hover{border-color:var(--teal);transform:translateY(-3px);box-shadow:0 14px 30px -22px var(--shadow)}
+.chip b{font-weight:700}
+.chip span{color:var(--ochre);font-size:.74rem;font-weight:800;letter-spacing:.05em}
+
+/* ---------- LANGUAGES ---------- */
+.lang-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+@media(max-width:680px){.lang-grid{grid-template-columns:repeat(2,1fr)}}
+.lang{text-align:center}
+.ring{width:120px;height:120px;margin:0 auto;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring .pct{position:absolute;inset:0;display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.5rem;font-weight:600;color:var(--teal)}
+.lang h4{margin-top:.7rem;font-family:'Fraunces',serif;font-size:1.1rem}
+.lang span{color:var(--ink-soft);font-size:.82rem}
+
+/* ---------- SKILLS ---------- */
+.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media(max-width:680px){.skill-grid{grid-template-columns:1fr}}
+.skill{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.5rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:.35s;position:relative;overflow:hidden;
+}
+.skill::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent,var(--paper-2));opacity:0;transition:.35s}
+.skill:hover{transform:translateY(-4px);border-color:var(--teal-soft)}
+.skill:hover::after{opacity:.6}
+.skill .ic{width:46px;height:46px;border-radius:12px;background:var(--paper-2);display:grid;place-items:center;flex-shrink:0;position:relative;z-index:2}
+.skill .ic svg{width:24px;height:24px;stroke:var(--teal);fill:none;stroke-width:1.8}
+.skill .txt{position:relative;z-index:2}
+.skill h4{font-family:'Fraunces',serif;font-size:1.1rem;margin-bottom:.2rem}
+.skill p{font-size:.86rem;color:var(--ink-soft)}
+
+/* ---------- HOBBIES ---------- */
+.hobbies{display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:center}
+.hobby{
+  flex:1;min-width:200px;max-width:300px;background:var(--card);border:1px solid var(--line);
+  border-radius:20px;padding:2rem 1.5rem;text-align:center;transition:.4s;
+}
+.hobby:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 26px 50px -30px var(--shadow)}
+.hobby .emo{font-size:2.6rem;display:block;margin-bottom:.6rem}
+.hobby h4{font-family:'Fraunces',serif;font-size:1.25rem}
+.hobby p{color:var(--ink-soft);font-size:.85rem;margin-top:.3rem}
+
+/* ---------- CONTACT ---------- */
+footer{background:var(--teal-deep);color:var(--paper);padding:clamp(3.5rem,7vw,6rem) clamp(1.2rem,5vw,4rem) 2.5rem}
+html[data-theme="dark"] footer{background:#0c1413}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;max-width:1000px;margin:0 auto}
+@media(max-width:740px){.foot-grid{grid-template-columns:1fr;gap:2rem}}
+footer h2{font-size:clamp(2rem,5vw,3rem);color:var(--paper);margin-bottom:1rem}
+footer h2 .ital{font-style:italic;color:var(--teal-soft)}
+.foot-contact a,.foot-contact div{display:flex;align-items:center;gap:.7rem;color:var(--paper);text-decoration:none;
+  margin-bottom:.9rem;font-size:.95rem;opacity:.92;transition:.25s}
+.foot-contact a:hover{opacity:1;transform:translateX(4px);color:var(--teal-soft)}
+.foot-contact .ic{width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;flex-shrink:0}
+.ref-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1.4rem}
+.ref-box .lbl{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-soft);font-weight:800}
+.ref-box h4{font-family:'Fraunces',serif;font-size:1.2rem;margin:.5rem 0 .2rem;color:var(--paper)}
+.ref-box p{font-size:.88rem;opacity:.85}
+.ref-box a{color:var(--teal-soft);text-decoration:none;font-size:.86rem}
+.foot-bottom{text-align:center;margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;opacity:.6;letter-spacing:.04em}
+
+.scroll-top{position:fixed;bottom:1.4rem;right:1.4rem;width:48px;height:48px;border-radius:50%;
+  background:var(--teal);color:var(--paper);border:none;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 26px -8px var(--teal);opacity:0;pointer-events:none;transition:.35s;z-index:900;font-size:1.2rem}
+.scroll-top.show{opacity:1;pointer-events:auto}
+.scroll-top:hover{background:var(--teal-deep);transform:translateY(-3px)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="brand"><span class="monogram">SP</span><span class="brandname">Samina Pervaiz</span></div>
+  <div class="nav-links">
+    <a href="#journey" data-i="nav_journey">Journey</a>
+    <a href="#experience" data-i="nav_exp">Experience</a>
+    <a href="#education" data-i="nav_edu">Education</a>
+    <a href="#languages" data-i="nav_lang">Languages</a>
+    <a href="#skills" data-i="nav_skills">Strengths</a>
+    <a href="#contact" data-i="nav_contact">Contact</a>
+  </div>
+  <div class="nav-tools">
+    <button class="toolbtn lang-toggle" id="langBtn"><b>EN</b>·SV</button>
+    <button class="toolbtn" id="themeBtn">🌙 <span data-i="theme">Theme</span></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <svg class="weave" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="wv" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="var(--teal-soft)"/><stop offset="1" stop-color="var(--ochre-soft)"/>
+      </linearGradient>
+    </defs>
+    <g stroke="url(#wv)" stroke-width="2" fill="none" opacity="0.5"></g>
+  </svg>
+  <div class="hero-grid">
+    <div class="hero-text reveal">
+      <span class="eyebrow" data-i="hero_eyebrow">Educator · Administrator · Mentor</span>
+      <h1 data-i="hero_name">Samina<br><span class="ital">Pervaiz</span></h1>
+      <p class="role" data-i="hero_role">Shaping young minds across two continents — from classrooms in Pakistan to multilingual learners in Malmö.</p>
+      <p class="lede" data-i="hero_lede">Nearly three decades guiding students, training teachers and running schools — now a study supervisor &amp; mother-tongue teacher with Malmö Stad.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#journey" data-i="hero_cta1">Explore my story →</a>
+        <a class="btn btn-ghost" href="#contact" data-i="hero_cta2">Get in touch</a>
+      </div>
+    </div>
+    <div class="portrait-wrap reveal">
+      <div class="portrait-ring"></div>
+      <div class="portrait" id="portrait"></div>
+      <div class="floaty f1"><span class="dot"></span><span data-i="float1">4 languages</span></div>
+      <div class="floaty f2"><span class="dot"></span><span data-i="float2">29 years teaching</span></div>
+      <div class="floaty f3"><span class="dot"></span><span data-i="float3">Pakistan → Sweden</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stat-grid">
+    <div class="stat reveal"><div class="num" data-count="29">0</div><div class="lbl" data-i="stat1">Years in education</div></div>
+    <div class="stat reveal"><div class="num" data-count="7" data-suffix="+">0</div><div class="lbl" data-i="stat2">Institutions</div></div>
+    <div class="stat reveal"><div class="num" data-count="4">0</div><div class="lbl" data-i="stat3">Languages fluent</div></div>
+    <div class="stat reveal"><div class="num" data-count="2">0</div><div class="lbl" data-i="stat4">Countries</div></div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">01</span>
+      <h2 data-i="j_title">A journey across borders</h2>
+      <p class="sub" data-i="j_sub">From Rawalpindi to Malmö — a career carried across languages and cultures.</p>
+    </div>
+    <div class="journey-card reveal">
+      <svg class="journey-svg" viewBox="0 0 900 220" aria-hidden="true">
+        <defs>
+          <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="var(--ochre)"/><stop offset="1" stop-color="var(--teal)"/>
+          </linearGradient>
+        </defs>
+        <path d="M120,170 Q450,-10 780,150" fill="none" stroke="var(--line)" stroke-width="3"/>
+        <path d="M120,170 Q450,-10 780,150" fill="none" stroke="url(#arc)" stroke-width="3" class="dash"/>
+        <g>
+          <circle cx="120" cy="170" r="11" fill="var(--ochre)"/>
+          <circle cx="120" cy="170" r="20" fill="none" stroke="var(--ochre)" stroke-width="1.5" opacity=".5"/>
+          <text x="120" y="205" text-anchor="middle" font-family="Fraunces,serif" font-size="17" font-weight="600" fill="var(--ink)">Pakistan</text>
+        </g>
+        <g>
+          <circle cx="450" cy="45" r="6" fill="var(--teal-soft)"/>
+          <text x="450" y="30" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="12" font-weight="700" fill="var(--ink-soft)">2019 · arrival</text>
+        </g>
+        <g>
+          <circle cx="780" cy="150" r="11" fill="var(--teal)"/>
+          <circle cx="780" cy="150" r="20" fill="none" stroke="var(--teal)" stroke-width="1.5" opacity=".5"/>
+          <text x="780" y="185" text-anchor="middle" font-family="Fraunces,serif" font-size="17" font-weight="600" fill="var(--ink)">Sweden</text>
+        </g>
+      </svg>
+      <div class="j-cities">
+        <div class="j-city"><h4 data-i="j_c1h">Rawalpindi · Lahore</h4><span data-i="j_c1s">22 years teaching, coordinating &amp; leading schools — from new teacher to principal.</span></div>
+        <div class="j-city"><h4 data-i="j_c2h">The bridge</h4><span data-i="j_c2s">Swedish language &amp; integration studies, re-qualifying as an academic in a new country.</span></div>
+        <div class="j-city"><h4 data-i="j_c3h">Malmö, Sweden</h4><span data-i="j_c3s">Study supervisor &amp; mother-tongue teacher with Malmö Stad, supporting newly arrived pupils.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">02</span>
+      <h2 data-i="e_title">Career timeline</h2>
+      <p class="sub" data-i="e_sub">Tap any role to expand. A path through classrooms, coordination and leadership.</p>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">03</span>
+      <h2 data-i="ed_title">Education &amp; qualifications</h2>
+      <p class="sub" data-i="ed_sub">Academic foundations built in Pakistan, extended in Sweden.</p>
+    </div>
+    <div class="two-col" id="eduGrid"></div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">04</span>
+      <h2 data-i="c_title">Training &amp; development</h2>
+      <p class="sub" data-i="c_sub">Continuous learning — pedagogy, leadership and integration in Sweden.</p>
+    </div>
+    <div class="chips" id="courseChips"></div>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section id="languages" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">05</span>
+      <h2 data-i="l_title">A multilingual educator</h2>
+      <p class="sub" data-i="l_sub">Four fluent languages — a true asset in a diverse classroom.</p>
+    </div>
+    <div class="lang-grid" id="langGrid"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">06</span>
+      <h2 data-i="s_title">Strengths that show up daily</h2>
+      <p class="sub" data-i="s_sub">The qualities colleagues and students rely on.</p>
+    </div>
+    <div class="skill-grid" id="skillGrid"></div>
+  </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">07</span>
+      <h2 data-i="h_title">Beyond the classroom</h2>
+      <p class="sub" data-i="h_sub">What keeps the curiosity alive.</p>
+    </div>
+    <div class="hobbies" id="hobbyGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact">
+  <div class="foot-grid">
+    <div class="reveal">
+      <h2 data-i="ct_title">Let's <span class="ital">connect</span></h2>
+      <p style="opacity:.85;margin-bottom:1.6rem;max-width:36ch" data-i="ct_sub">Open to roles in education, study supervision and school administration across the Öresund region.</p>
+      <div class="foot-contact">
+        <a href="mailto:saminapervaiz1999@gmail.com"><span class="ic">✉</span>saminapervaiz1999@gmail.com</a>
+        <a href="tel:+46704821562"><span class="ic">☎</span>+46 70 482 15 62</a>
+        <div><span class="ic">⌂</span>Svansjögatan 57, Lgh 1306, 217 66 Malmö</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="ref-box">
+        <div class="lbl" data-i="ref_lbl">Reference</div>
+        <h4>Suzanne Hörle</h4>
+        <p data-i="ref_role">Section Manager, Språkcentralen, Malmö Stad</p>
+        <p style="margin-top:.6rem">☎ 0729 613 473</p>
+        <a href="mailto:suzanne.horle@malmo.se">suzanne.horle@malmo.se</a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">© <span id="yr"></span> Samina Pervaiz · <span data-i="foot">Interactive CV</span></div>
+</footer>
+
+<button class="scroll-top" id="topBtn" aria-label="Back to top">↑</button>
+
+<script>
+/* ============ EMBLEM (academic crest — no avatar) ============ */
+document.getElementById('portrait').innerHTML = `
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--teal-soft)" stop-opacity=".30"/>
+      <stop offset="1" stop-color="var(--ochre-soft)" stop-opacity=".22"/>
+    </linearGradient>
+    <linearGradient id="bk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="var(--teal)"/><stop offset="1" stop-color="var(--teal-deep)"/>
+    </linearGradient>
+    <clipPath id="circ"><circle cx="150" cy="150" r="150"/></clipPath>
+    <path id="arcTop" d="M60,150 a90,90 0 0 1 180,0" fill="none"/>
+    <path id="arcBot" d="M64,150 a86,86 0 0 0 172,0" fill="none"/>
+  </defs>
+  <g clip-path="url(#circ)">
+    <rect width="300" height="300" fill="url(#bg)"/>
+    <!-- rising-sun rays of knowledge -->
+    <g stroke="var(--ochre)" stroke-width="2.4" opacity=".5" stroke-linecap="round">
+      <line x1="150" y1="118" x2="150" y2="86"/>
+      <line x1="118" y1="126" x2="100" y2="100"/>
+      <line x1="182" y1="126" x2="200" y2="100"/>
+      <line x1="100" y1="146" x2="74" y2="132"/>
+      <line x1="200" y1="146" x2="226" y2="132"/>
+      <line x1="134" y1="120" x2="124" y2="92"/>
+      <line x1="166" y1="120" x2="176" y2="92"/>
+    </g>
+    <!-- concentric guide rings -->
+    <circle cx="150" cy="150" r="118" fill="none" stroke="var(--teal-deep)" stroke-width="1" opacity=".25"/>
+    <circle cx="150" cy="150" r="104" fill="none" stroke="var(--teal-deep)" stroke-width="1.4" opacity=".4" stroke-dasharray="2 7"/>
+    <!-- open book -->
+    <g transform="translate(0,18)">
+      <path d="M150 150 C120 132 92 134 78 140 L78 196 C92 190 120 188 150 204 Z" fill="var(--card)" stroke="url(#bk)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M150 150 C180 132 208 134 222 140 L222 196 C208 190 180 188 150 204 Z" fill="var(--card)" stroke="url(#bk)" stroke-width="3" stroke-linejoin="round"/>
+      <line x1="150" y1="150" x2="150" y2="204" stroke="url(#bk)" stroke-width="3"/>
+      <g stroke="var(--teal-soft)" stroke-width="2" opacity=".7" stroke-linecap="round">
+        <line x1="92" y1="150" x2="136" y2="158"/><line x1="92" y1="162" x2="136" y2="170"/><line x1="92" y1="174" x2="130" y2="181"/>
+        <line x1="208" y1="150" x2="164" y2="158"/><line x1="208" y1="162" x2="164" y2="170"/><line x1="208" y1="174" x2="170" y2="181"/>
+      </g>
+      <!-- bookmark -->
+      <path d="M150 150 l0 26 6 -6 6 6 0 -26 z" fill="var(--ochre)"/>
+    </g>
+    <!-- arced text -->
+    <text font-family="Fraunces,serif" font-weight="600" font-size="15.5" letter-spacing="4" fill="var(--teal-deep)">
+      <textPath href="#arcTop" startOffset="50%" text-anchor="middle">EDUCATOR · MENTOR</textPath>
+    </text>
+    <text font-family="Hanken Grotesk,sans-serif" font-weight="800" font-size="12" letter-spacing="6" fill="var(--ochre)">
+      <textPath href="#arcBot" startOffset="50%" text-anchor="middle">SINCE 1997</textPath>
+    </text>
+    <!-- monogram star accents -->
+    <circle cx="78" cy="150" r="2.6" fill="var(--ochre)"/>
+    <circle cx="222" cy="150" r="2.6" fill="var(--ochre)"/>
+  </g>
+  <circle cx="150" cy="150" r="148" fill="none" stroke="var(--card)" stroke-width="2"/>
+</svg>`;
+
+/* ============ DATA ============ */
+const DATA = {
+  timeline:[
+    {role_en:"Mother-tongue Teacher & Study Supervisor",role_sv:"Modersmålslärare & Studiehandledare",org:"Malmö Stad",place:"Malmö, Sweden",year:"2020–2026",
+     d_en:"Supporting newly arrived pupils in their first language, bridging curriculum and culture across subjects.",d_sv:"Stödjer nyanlända elever på modersmålet och bygger broar mellan läroplan och kultur.",tag_en:"Current role",tag_sv:"Nuvarande roll"},
+    {role_en:"Substitute Teacher",role_sv:"Vikarie",org:"Pedagogpoolen",place:"Sweden",year:"2019–2020",
+     d_en:"Stepped into classrooms across schools, adapting quickly to new groups and routines.",d_sv:"Hoppade in i klassrum på olika skolor och anpassade mig snabbt till nya grupper.",tag_en:"Flexibility",tag_sv:"Flexibilitet"},
+    {role_en:"Study Supervisor & Mother-tongue Teacher",role_sv:"Studiehandledare & Modersmålslärare",org:"Burlöv kommun",place:"Burlöv, Sweden",year:"2019–2020",
+     d_en:"First Swedish education role — guiding multilingual learners and collaborating with subject teachers.",d_sv:"Första rollen i svensk skola — vägledde flerspråkiga elever och samarbetade med ämneslärare.",tag_en:"New chapter",tag_sv:"Nytt kapitel"},
+    {role_en:"Principal",role_sv:"Rektor",org:"Roots Millennium Schools",place:"Pakistan",year:"2017",
+     d_en:"Led a school community — overseeing staff, academics and the daily life of the institution.",d_sv:"Ledde en skola — ansvarade för personal, undervisning och skolans dagliga verksamhet.",tag_en:"Leadership",tag_sv:"Ledarskap"},
+    {role_en:"School Coordinator",role_sv:"Skolsamordnare",org:"Beaconhouse School System",place:"Pakistan",year:"2012–2016",
+     d_en:"Coordinated mentorship, lesson planning, teacher training and school meetings across the campus.",d_sv:"Samordnade mentorskap, lektionsplanering, lärarutbildning och skolmöten.",tag_en:"Administration",tag_sv:"Administration"},
+    {role_en:"Teacher",role_sv:"Lärare",org:"Beaconhouse School System",place:"Pakistan",year:"2008–2012",
+     d_en:"Taught science, social studies and history, completing pedagogical certification courses.",d_sv:"Undervisade i naturvetenskap, samhällskunskap och historia samt genomgick pedagogiska kurser.",tag_en:"Teaching",tag_sv:"Undervisning"},
+    {role_en:"Teacher",role_sv:"Lärare",org:"Spring Field Public School",place:"Pakistan",year:"1997–1999",
+     d_en:"Where it all began — early years in the classroom that set the course for a lifelong vocation.",d_sv:"Där allt började — tidiga år i klassrummet som lade grunden för ett livslångt kall.",tag_en:"The beginning",tag_sv:"Början"}
+  ],
+  education:[
+    {deg_en:"English 6",deg_sv:"Engelska 6",meta:"Komvux Malmö, Sweden",yr:"2023"},
+    {deg_en:"Swedish as a Second Language (level 1–2)",deg_sv:"Svenska som andraspråk, grundnivå del 1–2",meta:"Malmö, Sweden",yr:"2020"},
+    {deg_en:"Beaconhouse Certificate in Teaching (BCT)",deg_sv:"Beaconhouse Certificate in Teaching (BCT)",meta:"Rawalpindi, Pakistan",yr:"2012–2013"},
+    {deg_en:"Diploma in Computer Applications (DCA)",deg_sv:"Diploma in Computer Applications (DCA)",meta:"Viqar un Nisa Noon College, Rawalpindi",yr:"2001–2002"},
+    {deg_en:"Bachelor of Arts — Psychology, Political Science & Persian",deg_sv:"Kandidatexamen — Psykologi, Statskunskap & Persiska",meta:"Punjab University, Pakistan",yr:"1995"},
+    {deg_en:"FSc (Pre-Medical) — Biology, Chemistry, Physics",deg_sv:"FSc (Pre-Medical) — Biologi, Kemi, Fysik",meta:"Rawalpindi, Pakistan",yr:"1993"}
+  ],
+  courses:[
+    {t_en:"Professional language for mother-tongue teachers",t_sv:"Professionsspråket för modersmålslärare",y:"2025–2026"},
+    {t_en:"The Foundation Course — skill implementation",t_sv:"The Foundation Course — implementering",y:"2012"},
+    {t_en:"The Induction Course — pedagogical skill",t_sv:"The Induction Course — pedagogisk skicklighet",y:"2008"},
+    {t_en:"Swedish for immigrants — level D / basic B",t_sv:"SFI — nivå D / grundläggande B",y:"2019–2020"},
+    {t_en:"Korta vägen (fast track for academics)",t_sv:"Korta vägen",y:"2019"},
+    {t_en:"Swedish for newly arrived academics",t_sv:"Svenska för nyanlända akademiker",y:"2018"},
+    {t_en:"Society & health orientation",t_sv:"Samhälls- & hälsoorientering",y:"2018"},
+    {t_en:"8 yrs teaching science, social studies & history",t_sv:"8 års undervisning i NO, SO & historia",y:"Exp."},
+    {t_en:"4 yrs school administration & teacher training",t_sv:"4 års skoladministration & lärarutbildning",y:"Exp."}
+  ],
+  langs:[
+    {n_en:"English",n_sv:"Engelska",lvl_en:"Fluent",lvl_sv:"Flytande",p:96},
+    {n_en:"Urdu",n_sv:"Urdu",lvl_en:"Native / Fluent",lvl_sv:"Modersmål",p:100},
+    {n_en:"Punjabi",n_sv:"Punjabi",lvl_en:"Native / Fluent",lvl_sv:"Modersmål",p:100},
+    {n_en:"Swedish",n_sv:"Svenska",lvl_en:"Fluent",lvl_sv:"Flytande",p:88}
+  ],
+  skills:[
+    {t_en:"Self-motivated & interpersonal",t_sv:"Självgående & social",d_en:"Builds warm, trusting relationships with students and colleagues alike.",d_sv:"Bygger varma, förtroendefulla relationer med elever och kollegor.",ic:'<path d="M12 21s-7-4.35-9.5-8.5C0 9 2 5 5.5 5 8 5 12 8 12 8s4-3 6.5-3C22 5 24 9 21.5 12.5 19 16.65 12 21 12 21z"/>'},
+    {t_en:"Energetic & determined",t_sv:"Energisk & målmedveten",d_en:"High energy, hard-working and committed to seeing things through.",d_sv:"Hög energi, hårt arbetande och engagerad i att slutföra uppgifter.",ic:'<path d="M13 2 3 14h7l-1 8 10-12h-7z"/>'},
+    {t_en:"Tolerant & flexible",t_sv:"Tolerant & flexibel",d_en:"Adapts gracefully to new situations, cultures and classrooms.",d_sv:"Anpassar sig smidigt till nya situationer, kulturer och klassrum.",ic:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/>'},
+    {t_en:"Punctual & reliable",t_sv:"Punktlig & pålitlig",d_en:"Responsible, dependable and trusted with leadership and coordination.",d_sv:"Ansvarsfull, pålitlig och anförtrodd ledning och samordning.",ic:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>'}
+  ],
+  hobbies:[
+    {emo:"🪡",t_en:"Dress Design",t_sv:"Klänningsdesign",d_en:"Creativity stitched by hand.",d_sv:"Kreativitet sydd för hand."},
+    {emo:"📖",t_en:"Reading",t_sv:"Läsning",d_en:"A lifelong learner's habit.",d_sv:"En livslång inlärares vana."},
+    {emo:"✈️",t_en:"Travel",t_sv:"Resor",d_en:"Curiosity about the world.",d_sv:"Nyfiken på världen."}
+  ]
+};
+
+/* ============ I18N STRINGS ============ */
+const I18N={
+  en:{
+    nav_journey:"Journey",nav_exp:"Experience",nav_edu:"Education",nav_lang:"Languages",nav_skills:"Strengths",nav_contact:"Contact",theme:"Theme",
+    hero_eyebrow:"Educator · Administrator · Mentor",hero_name:"Samina|Pervaiz",
+    hero_role:"Shaping young minds across two continents — from classrooms in Pakistan to multilingual learners in Malmö.",
+    hero_lede:"Nearly three decades guiding students, training teachers and running schools — now a study supervisor & mother-tongue teacher with Malmö Stad.",
+    hero_cta1:"Explore my story →",hero_cta2:"Get in touch",
+    float1:"4 languages",float2:"29 years teaching",float3:"Pakistan → Sweden",
+    stat1:"Years in education",stat2:"Institutions",stat3:"Languages fluent",stat4:"Countries",
+    j_title:"A journey across borders",j_sub:"From Rawalpindi to Malmö — a career carried across languages and cultures.",
+    j_c1h:"Rawalpindi · Lahore",j_c1s:"22 years teaching, coordinating & leading schools — from new teacher to principal.",
+    j_c2h:"The bridge",j_c2s:"Swedish language & integration studies, re-qualifying as an academic in a new country.",
+    j_c3h:"Malmö, Sweden",j_c3s:"Study supervisor & mother-tongue teacher with Malmö Stad, supporting newly arrived pupils.",
+    e_title:"Career timeline",e_sub:"Tap any role to expand. A path through classrooms, coordination and leadership.",
+    ed_title:"Education & qualifications",ed_sub:"Academic foundations built in Pakistan, extended in Sweden.",
+    c_title:"Training & development",c_sub:"Continuous learning — pedagogy, leadership and integration in Sweden.",
+    l_title:"A multilingual educator",l_sub:"Four fluent languages — a true asset in a diverse classroom.",
+    s_title:"Strengths that show up daily",s_sub:"The qualities colleagues and students rely on.",
+    h_title:"Beyond the classroom",h_sub:"What keeps the curiosity alive.",
+    ct_title:"Let's |connect",ct_sub:"Open to roles in education, study supervision and school administration across the Öresund region.",
+    ref_lbl:"Reference",ref_role:"Section Manager, Språkcentralen, Malmö Stad",foot:"Interactive CV"
+  },
+  sv:{
+    nav_journey:"Resa",nav_exp:"Erfarenhet",nav_edu:"Utbildning",nav_lang:"Språk",nav_skills:"Styrkor",nav_contact:"Kontakt",theme:"Tema",
+    hero_eyebrow:"Pedagog · Administratör · Mentor",hero_name:"Samina|Pervaiz",
+    hero_role:"Formar unga sinnen över två kontinenter — från klassrum i Pakistan till flerspråkiga elever i Malmö.",
+    hero_lede:"Nästan tre decennier av att vägleda elever, utbilda lärare och leda skolor — nu studiehandledare & modersmålslärare hos Malmö Stad.",
+    hero_cta1:"Utforska min historia →",hero_cta2:"Kontakta mig",
+    float1:"4 språk",float2:"29 års undervisning",float3:"Pakistan → Sverige",
+    stat1:"År inom utbildning",stat2:"Institutioner",stat3:"Flytande språk",stat4:"Länder",
+    j_title:"En resa över gränser",j_sub:"Från Rawalpindi till Malmö — en karriär buren genom språk och kulturer.",
+    j_c1h:"Rawalpindi · Lahore",j_c1s:"22 år av undervisning, samordning & ledning — från ny lärare till rektor.",
+    j_c2h:"Bron",j_c2s:"Svenska språk- och integrationsstudier, omkvalificering som akademiker i ett nytt land.",
+    j_c3h:"Malmö, Sverige",j_c3s:"Studiehandledare & modersmålslärare hos Malmö Stad, stöd för nyanlända elever.",
+    e_title:"Karriärstidslinje",e_sub:"Tryck på en roll för att expandera. En väg genom klassrum, samordning och ledarskap.",
+    ed_title:"Utbildning & kvalifikationer",ed_sub:"Akademisk grund byggd i Pakistan, utökad i Sverige.",
+    c_title:"Kurser & utveckling",c_sub:"Ständigt lärande — pedagogik, ledarskap och integration i Sverige.",
+    l_title:"En flerspråkig pedagog",l_sub:"Fyra flytande språk — en verklig tillgång i ett mångkulturellt klassrum.",
+    s_title:"Styrkor som syns dagligen",s_sub:"Egenskaperna kollegor och elever litar på.",
+    h_title:"Utanför klassrummet",h_sub:"Det som håller nyfikenheten vid liv.",
+    ct_title:"Låt oss |ses",ct_sub:"Öppen för roller inom utbildning, studiehandledning och skoladministration i Öresundsregionen.",
+    ref_lbl:"Referens",ref_role:"Sektionschef, Språkcentralen, Malmö Stad",foot:"Interaktivt CV"
+  }
+};
+
+let LANG="en";
+
+/* ============ RENDER ============ */
+function buildTimeline(){
+  const el=document.getElementById('timeline');el.innerHTML="";
+  DATA.timeline.forEach((t,i)=>{
+    const d=document.createElement('div');d.className="tl-item reveal";d.style.transitionDelay=(i*40)+"ms";
+    d.innerHTML=`<div class="tl-card">
+      <div class="tl-top"><div><div class="tl-role">${t['role_'+LANG]}</div>
+      <div class="tl-org">${t.org}</div><div class="tl-place">${t.place}</div></div>
+      <div class="tl-year">${t.year}</div></div>
+      <div class="tl-detail">${t['d_'+LANG]}<br><span class="tl-tag">${t['tag_'+LANG]}</span></div></div>`;
+    d.addEventListener('click',()=>d.classList.toggle('open'));
+    el.appendChild(d);
+  });
+}
+function buildEdu(){
+  const el=document.getElementById('eduGrid');el.innerHTML="";
+  DATA.education.forEach((e,i)=>{
+    const d=document.createElement('div');d.className="edu-card reveal";d.style.transitionDelay=(i*40)+"ms";
+    d.innerHTML=`<div class="yr">${e.yr}</div><div class="deg">${e['deg_'+LANG]}</div><div class="meta">${e.meta}</div>`;
+    el.appendChild(d);
+  });
+}
+function buildCourses(){
+  const el=document.getElementById('courseChips');el.innerHTML="";
+  DATA.courses.forEach((c,i)=>{
+    const d=document.createElement('div');d.className="chip reveal";d.style.transitionDelay=(i*30)+"ms";
+    d.innerHTML=`<span>${c.y}</span><b>${c['t_'+LANG]}</b>`;
+    el.appendChild(d);
+  });
+}
+function buildLangs(){
+  const el=document.getElementById('langGrid');el.innerHTML="";
+  DATA.langs.forEach((l,i)=>{
+    const r=46,c=2*Math.PI*r,off=c*(1-l.p/100);
+    const d=document.createElement('div');d.className="lang reveal";d.style.transitionDelay=(i*60)+"ms";
+    d.innerHTML=`<div class="ring"><svg width="120" height="120" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="${r}" fill="none" stroke="var(--line)" stroke-width="9"/>
+      <circle class="ringfg" cx="60" cy="60" r="${r}" fill="none" stroke="var(--teal)" stroke-width="9"
+        stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${c}" data-off="${off}"/>
+      </svg><div class="pct">${l.p}%</div></div>
+      <h4>${l['n_'+LANG]}</h4><span>${l['lvl_'+LANG]}</span>`;
+    el.appendChild(d);
+  });
+}
+function buildSkills(){
+  const el=document.getElementById('skillGrid');el.innerHTML="";
+  DATA.skills.forEach((s,i)=>{
+    const d=document.createElement('div');d.className="skill reveal";d.style.transitionDelay=(i*60)+"ms";
+    d.innerHTML=`<div class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">${s.ic}</svg></div>
+      <div class="txt"><h4>${s['t_'+LANG]}</h4><p>${s['d_'+LANG]}</p></div>`;
+    el.appendChild(d);
+  });
+}
+function buildHobbies(){
+  const el=document.getElementById('hobbyGrid');el.innerHTML="";
+  DATA.hobbies.forEach((h,i)=>{
+    const d=document.createElement('div');d.className="hobby reveal";d.style.transitionDelay=(i*80)+"ms";
+    d.innerHTML=`<span class="emo">${h.emo}</span><h4>${h['t_'+LANG]}</h4><p>${h['d_'+LANG]}</p>`;
+    el.appendChild(d);
+  });
+}
+
+/* ============ I18N APPLY ============ */
+function applyI18n(){
+  const t=I18N[LANG];
+  document.querySelectorAll('[data-i]').forEach(node=>{
+    const key=node.getAttribute('data-i');if(!t[key])return;
+    let val=t[key];
+    if(val.includes('|')){
+      const parts=val.split('|');
+      if(key==='hero_name')node.innerHTML=`${parts[0]}<br><span class="ital">${parts[1]}</span>`;
+      else node.innerHTML=`${parts[0]}<span class="ital">${parts[1]}</span>`;
+    } else node.textContent=val;
+  });
+  document.documentElement.lang=LANG;
+}
+
+function renderAll(){
+  buildTimeline();buildEdu();buildCourses();buildLangs();buildSkills();buildHobbies();applyI18n();
+  setupReveal();
+}
+
+/* ============ REVEAL + COUNTERS + RINGS ============ */
+let io;
+function setupReveal(){
+  if(io)io.disconnect();
+  io=new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        if(e.target.classList.contains('stat'))animateCount(e.target.querySelector('.num'));
+        if(e.target.classList.contains('lang'))animateRing(e.target.querySelector('.ringfg'));
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.18});
+  document.querySelectorAll('.reveal').forEach(n=>io.observe(n));
+}
+function animateCount(node){
+  const target=+node.getAttribute('data-count');const suf=node.getAttribute('data-suffix')||"";
+  let cur=0;const step=Math.max(1,Math.round(target/40));
+  const t=setInterval(()=>{cur+=step;if(cur>=target){cur=target;clearInterval(t);}node.textContent=cur+suf;},28);
+}
+function animateRing(node){
+  if(!node)return;requestAnimationFrame(()=>{node.style.transition="stroke-dashoffset 1.4s cubic-bezier(.2,.7,.2,1)";node.style.strokeDashoffset=node.getAttribute('data-off');});
+}
+
+/* ============ TOGGLES ============ */
+document.getElementById('langBtn').addEventListener('click',function(){
+  LANG=LANG==="en"?"sv":"en";
+  this.innerHTML=LANG==="en"?'<b>EN</b>·SV':'EN·<b>SV</b>';
+  renderAll();
+});
+document.getElementById('themeBtn').addEventListener('click',function(){
+  const dark=document.documentElement.getAttribute('data-theme')==="dark";
+  document.documentElement.setAttribute('data-theme',dark?"light":"dark");
+  this.firstChild.textContent=dark?"🌙 ":"☀ ";
+});
+
+/* scroll-to-top */
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>{topBtn.classList.toggle('show',window.scrollY>700);});
+topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* hero weave lines */
+(function(){
+  const g=document.querySelector('.weave g');let s="";
+  for(let i=0;i<14;i++){const y=i*70-40;s+=`<path d="M0 ${y} Q360 ${y+50} 720 ${y} T1440 ${y}"/>`;}
+  g.innerHTML=s;
+})();
+
+renderAll();
+</script>
+</body>
+</html>
